@@ -1,4 +1,4 @@
-# Animation Controller
+# Animation *(controllers.animation)*
 > Controls GIF animation
 
 ```python
