@@ -12,16 +12,135 @@ class GifCropper:
 
 Initializes a new GifCropper instance with attributes:
 
-> **info: model.GifInfo**  
+> `info: model.GifInfo  `
 >- Object containing the gif file information.
 
-> **box: model.units.CropBox(x0, y0, x1, y1)**  
+> `box: model.units.CropBox(x0, y0, x1, y1)`  
 >- Coordinates to crop the file.
 
-> **preserve_fps : bool**
+> `preserve_fps : bool`
 >- If true the output will have the same frame rate as the input.
 
 ## Usage
 ```python
 cropper = GifCropper(info, box, preserve_fps)
+```
+
+***
+
+# export_gif ( )
+> Class function
+
+> Executes a threaded call to GifCropper object **_crop_file( )** function
+
+## Definition
+```python
+    def export_gif(self):
+        with ThreadPoolExecutor() as e:
+            task = e.submit(self._crop_file)
+            _show_progress(task)
+            result = task.result()
+        return result
+```
+
+## Usage
+```python
+output = cropper.export_gif()
+```
+
+***
+
+# _crop_file ( )
+> Internal class function
+
+> _Needs to be called within a thread._  
+> Crops a gif file according to instance attributes:  
+> [**info, box**, **preserve_fps**](google.com)
+
+## Definition
+```python
+    def _crop_file(self) -> str:
+        file = self.info.gif_file
+        output = f"{splitext(file)[0]}_CROP.gif"
+        gif_obj = VideoFileClip(file).subclip(0)
+        gif_obj = crop(gif_obj, *self.box)
+        output = _write_output(output, gif_obj)
+        if self.preserve_fps:
+            in_n_frames = self.info.n_frames
+            fps = _calculate_real_fps(output, in_n_frames)
+            output = _write_output(output, gif_obj, fps)
+        gif_obj.close()
+        return output
+```
+
+## Usage
+> Called by [export_gif( )](google.com) function.
+
+***
+
+# Module attributes
+> `_DEFAULT_FPS: float = 20.0`  
+>- _Default exporting frame rate value_
+> 
+***
+
+# _write_output (output, obj, fps=_DEFAULT_FPS)
+> Internal module function
+
+> Exports a GIF file and returns the specified output path. 
+
+> **output:**  
+>- Output GIF file path
+
+> **obj:**  
+>- MoviePy GIF object
+
+> **fps: float**
+>- Exporting frame rate value, where `_DEFAULT_FPS = 20.0`
+
+
+## Definition
+```python
+def _write_output(output, obj, fps=_DEFAULT_FPS) -> Any:
+    obj.write_gif(filename=output, program='ffmpeg', fps=fps)
+    return output
+```
+
+## Usage
+```python
+output = _write_output(output, gif_obj)
+```
+
+***
+
+# function ( )
+> Internal module function
+
+> Description
+
+## Definition
+```python
+code
+```
+
+## Usage
+```python
+code
+```
+
+***
+
+# function ( )
+> Internal module function
+
+> Description
+
+## Definition
+```python
+code
+```
+
+## Usage
+```python
+code
 ```
