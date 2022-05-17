@@ -26,7 +26,7 @@ cropper = GifCropper(info, box, preserve_fps)
 ***
 
 # export_gif ( )
-> **Instance function**
+> `Instance function`
 
 > Executes a threaded call to GifCropper object **_crop_file( )** function
 
@@ -48,7 +48,8 @@ output = cropper.export_gif()
 ***
 
 # _crop_file ( )
-> `Internal` **Instance function**
+> `Internal - Instance function`
+
 
 > _Needs to be called within a thread._  
 > Crops a gif file according to instance attributes:  
@@ -82,18 +83,15 @@ output = cropper.export_gif()
 ***
 
 # _write_output (output, obj, fps=_DEFAULT_FPS)
-> `Internal` **Module function**
+> `Internal - Module function`
 
 > Exports a GIF file and returns the specified output path. 
 
-> **output:**  
->- Output GIF file path
+> `output` Output GIF file path
 
-> **obj:**  
->- MoviePy GIF object
+> `obj` MoviePy GIF object
 
-> **fps: float**
->- Exporting frame rate value, where `_DEFAULT_FPS = 20.0`
+> `fps: float` Exporting frame rate value, where `_DEFAULT_FPS = 20.0`
 
 
 ## Definition
