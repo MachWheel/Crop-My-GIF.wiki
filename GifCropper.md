@@ -72,12 +72,11 @@ output = cropper.export_gif()
 ***
 
 # Module attributes
-> `_DEFAULT_FPS: float = 20.0`  
->- _Default exporting frame rate value_
-> 
+> `_DEFAULT_FPS: float = 20.0` _Default exporting frame rate value_
+
 ***
 
-# _write_output (output, obj, fps=_DEFAULT_FPS)
+# _write_output (output, obj, fps)
 > `Internal - Module function`  
 > Exports a GIF file and returns the specified output path. 
 
