@@ -1,7 +1,7 @@
 # GifCropper *(controllers.gif_cropper)*
 **Controller responsible for cropping the GIF file**
 
-## Definition
+### Definition
 ```python
 class GifCropper:
     def __init__(self, info: model.GifInfo, box: model.units.CropBox, preserve_fps: bool):
@@ -18,7 +18,7 @@ class GifCropper:
 
 > `preserve_fps: bool` If true the output will have the same frame rate as the input.
 
-## Usage
+### Usage
 ```python
 cropper = GifCropper(info, box, preserve_fps)
 ```
@@ -29,7 +29,7 @@ cropper = GifCropper(info, box, preserve_fps)
 > `Instance function`  
 > Executes a threaded call to GifCropper object **_crop_file( )** function
 
-## Definition
+### Definition
 ```python
     def export_gif(self):
         with ThreadPoolExecutor() as e:
@@ -39,7 +39,7 @@ cropper = GifCropper(info, box, preserve_fps)
         return result
 ```
 
-## Usage
+### Usage
 ```python
 output = cropper.export_gif()
 ```
@@ -52,7 +52,7 @@ output = cropper.export_gif()
 > Crops a gif file according to instance attributes:  
 > [**info, box**, **preserve_fps**](google.com)
 
-## Definition
+### Definition
 ```python
     def _crop_file(self) -> str:
         file = self.info.gif_file
@@ -68,7 +68,7 @@ output = cropper.export_gif()
         return output
 ```
 
-## Usage
+### Usage
 > Called by [export_gif( )](google.com) function.
 
 ***
@@ -90,14 +90,14 @@ output = cropper.export_gif()
 > `fps: float` Exporting frame rate value, where `_DEFAULT_FPS = 20.0`
 
 
-## Definition
+### Definition
 ```python
 def _write_output(output, obj, fps=_DEFAULT_FPS) -> Any:
     obj.write_gif(filename=output, program='ffmpeg', fps=fps)
     return output
 ```
 
-## Usage
+### Usage
 ```python
 output = _write_output(output, gif_obj)
 ```
@@ -111,12 +111,12 @@ output = _write_output(output, gif_obj, 60.0)
 > `Internal` **Module function**  
 > Description
 
-## Definition
+### Definition
 ```python
 code
 ```
 
-## Usage
+### Usage
 ```python
 code
 ```
@@ -127,12 +127,12 @@ code
 > `Internal` **Module function**  
 > Description
 
-## Definition
+### Definition
 ```python
 code
 ```
 
-## Usage
+### Usage
 ```python
 code
 ```
