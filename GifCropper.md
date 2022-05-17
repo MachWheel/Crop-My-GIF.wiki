@@ -10,9 +10,8 @@ class GifCropper:
         self.preserve_fps = preserve_fps
 ```
 
-Initializes a new GifCropper instance.
+Initializes a new GifCropper instance with attributes:
 
-###  Attributes:
 > **info: model.GifInfo**  
 >- Object containing the gif file information.
 
