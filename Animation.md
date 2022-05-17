@@ -1,4 +1,4 @@
-# Animation
+# Animation Controller
 > Controls GIF animation
 
 ```python
