@@ -12,14 +12,11 @@ class GifCropper:
 
 > **Initializes a new GifCropper instance with attributes:**
 
-> `info: model.GifInfo  `
->- Object containing the gif file information.
+> `info: model.GifInfo` Object containing the gif file information.
 
-> `box: model.units.CropBox(x0, y0, x1, y1)`  
->- Coordinates to crop the file.
+> `box: model.units.CropBox(x0, y0, x1, y1)` Coordinates to crop the file.
 
-> `preserve_fps : bool`
->- If true the output will have the same frame rate as the input.
+> `preserve_fps : bool` If true the output will have the same frame rate as the input.
 
 ## Usage
 ```python
