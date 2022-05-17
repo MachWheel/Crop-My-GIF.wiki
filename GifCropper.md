@@ -48,7 +48,7 @@ output = cropper.export_gif()
 > `Internal - Instance function`  
 > _Needs to be called within a thread._  
 > Crops a gif file according to instance attributes:  
-> [**info, box**, **preserve_fps**](GifCropper#definition)
+> [`info, box, preserve_fps`](GifCropper#definition)
 
 ### Definition
 ```python
@@ -67,7 +67,7 @@ output = cropper.export_gif()
 ```
 
 ### Usage
-> Called by [export_gif( )](GifCropper#export_gif--) function.
+> Called by [`export_gif()`](GifCropper#export_gif--) function.
 
 ***
 
