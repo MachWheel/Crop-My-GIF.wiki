@@ -1,5 +1,5 @@
 # Animation
-### Controls GIF animation
+**Controls GIF animation**
 
 ```python
 class Animation:
