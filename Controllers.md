@@ -1,5 +1,5 @@
 # Animation
-**Controls GIF animation**
+> Controls GIF animation
 
 ```python
 class Animation:
@@ -8,8 +8,6 @@ class Animation:
         self.info = gif_info
         self.stop_animation = False
 ```
-
-***
 
 # start ( )
 **Starts a thread that generates animation events.**
@@ -74,6 +72,7 @@ animation.hide_and_pause()
 ***
 
 # unhide_and_resume ( )
+**Show hiddencurrent view and stops the animation thread.**
 ## Definition
 ```python
 def unhide_and_resume(self):
