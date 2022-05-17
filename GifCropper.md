@@ -10,7 +10,7 @@ class GifCropper:
         self.preserve_fps = preserve_fps
 ```
 
-Initializes a new GifCropper instance with attributes:
+> **Initializes a new GifCropper instance with attributes:**
 
 > `info: model.GifInfo  `
 >- Object containing the gif file information.
@@ -109,6 +109,9 @@ def _write_output(output, obj, fps=_DEFAULT_FPS) -> Any:
 ## Usage
 ```python
 output = _write_output(output, gif_obj)
+```
+```python
+output = _write_output(output, gif_obj, 60.0)
 ```
 
 ***
