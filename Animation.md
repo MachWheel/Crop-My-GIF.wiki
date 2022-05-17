@@ -70,7 +70,7 @@ animation.hide_and_pause()
 ***
 
 # unhide_and_resume ( )
-**Show hiddencurrent view and stops the animation thread.**
+**Show hidden view and restarts the animation thread.**
 ## Definition
 ```python
 def unhide_and_resume(self):
