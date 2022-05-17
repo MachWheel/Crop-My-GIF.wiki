@@ -10,7 +10,7 @@ class Animation:
 ```
 
 # start ( )
-**Starts a thread that generates animation events.**
+> Starts a thread that generates animation events.
 ## Definition
 ```python
     def start(self):
@@ -33,10 +33,8 @@ animation.start()
 ***
 
 # _frame_events (n_frames, stop)
-**Needs to be called within a thread.**
-
-Generates a PySimpleGUI Window event: **("NextFrame", n)** every **0.01 second**.
-
+> **Needs to be called within a thread.**  
+Generates a PySimpleGUI Window event: **("NextFrame", n)** every **0.01 second**.  
 **"n"** represents the **current gif frame**.
 ## Definition
 ```python
@@ -52,7 +50,7 @@ Generates a PySimpleGUI Window event: **("NextFrame", n)** every **0.01 second**
             self.view.write_event_value('NextFrame', frame)
 ```
 ## Usage
-See start()
+> See [start( )](https://github.com/MachWheel/Crop-My-GIF/wiki/Controllers/#start--)
 
 ***
 
@@ -82,5 +80,5 @@ def unhide_and_resume(self):
 ```
 ## Usage
 ```python
-animation.unhide_and_resume ()
+animation.unhide_and_resume()
 ```
