@@ -13,7 +13,7 @@ class Animation:
 
 # start ( )
 **Starts a thread that generates animation events.**
-## Definition: 
+## Definition
 ```python
     def start(self):
         frames_thread = Thread(
@@ -26,7 +26,7 @@ class Animation:
         )
         frames_thread.start()
 ```
-## Usage: 
+## Usage
 ```python
 animation = Animation(view: sg.Window, info: GifInfo)
 animation.start()
@@ -40,7 +40,7 @@ animation.start()
 Generates a PySimpleGUI Window event: **("NextFrame", n)** every **0.01 second**.
 
 **"n"** represents the **current gif frame**.
-## Definition: 
+## Definition
 ```python
     def _frame_events(self, n_frames: int, stop):
         print('Animation thread started.')
@@ -60,13 +60,13 @@ See start()
 
 # hide_and_pause ( )
 **Hides current view and stops the animation thread.**
-## Definition: 
+## Definition
 ```python
     def hide_and_pause(self):
         self.view.hide()
         self.stop_animation = True
 ```
-## Usage: 
+## Usage
 ```python
 animation.hide_and_pause()
 ```
@@ -74,14 +74,14 @@ animation.hide_and_pause()
 ***
 
 # unhide_and_resume ( )
-## Definition: 
+## Definition
 ```python
 def unhide_and_resume(self):
     self.view.un_hide()
     self.stop_animation = False
     self.start()
 ```
-## Usage: 
+## Usage
 ```python
 animation.unhide_and_resume ()
 ```
