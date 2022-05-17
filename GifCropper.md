@@ -81,12 +81,9 @@ output = cropper.export_gif()
 > `Internal - Module function`  
 > Exports a GIF file and returns the specified output path. 
 
-> `output` Output GIF file path
-
-> `obj` MoviePy GIF object
-
+> `output` Output GIF file path  
+> `obj` MoviePy GIF object  
 > `fps: float` Exporting frame rate value, where `_DEFAULT_FPS = 20.0`
-
 
 ### Definition
 ```python
