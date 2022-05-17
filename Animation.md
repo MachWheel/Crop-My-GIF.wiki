@@ -1,6 +1,6 @@
 # Animation *(controllers.animation)*
 > Controls GIF animation
-
+## Definition
 ```python
 class Animation:
     def __init__(self, view: Window, gif_info: GifInfo):
@@ -8,6 +8,12 @@ class Animation:
         self.info = gif_info
         self.stop_animation = False
 ```
+## Usage
+```python
+animation = Animation(view, info)
+```
+
+***
 
 # start ( )
 > Starts a thread that generates animation events.
