@@ -10,6 +10,16 @@ class Animation:
         self.info = gif_info
         self.stop_animation = False
 ```
+
+**New Animation instance initializes with following attributes:**
+
+> `view: sg.Window`  
+> _Object containing PySimpleGUI view_  
+
+> `gif_info: model.GifInfo`  
+> _Model object containing the GIF file information_ 
+
+
 ## Usage
 ```python
 animation = Animation(view, info)
