@@ -1,6 +1,19 @@
 # Controllers
-## [Animation](https://github.com/MachWheel/Crop-My-GIF/wiki/Animation)
-## [GifCropper](https://github.com/MachWheel/Crop-My-GIF/wiki/GifCropper)
+## [Animation](Animation)
+> **Controls the currently displayed GIF animation**
+- `__init__:`
+  - [`animation = Animation(view, info)`](Animation#definition)
+
+- `Instance functions:`
+  - [`start()`](Animation.start)
+  - [`hide_and_pause()`](Animation.hide_and_pause)
+  - [`unhide_and_resume()`](Animation.unhide_and_resume)
+
+- `Internal - Instance function:`
+  - [`_frame_events()`](Animation._frame_events)
+
+
+## [GifCropper](GifCropper)
 > **Controller responsible for cropping the GIF file**
 - `__init__:`
   - [`cropper = GifCropper(info, box, preserve_fps)`](GifCropper#definition)
