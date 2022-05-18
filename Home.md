@@ -1,6 +1,6 @@
 # Controllers
 ## [Animation](Animation)
-> **Controls the currently displayed GIF animation**
+**Controls the currently displayed GIF animation**
 
 > **Initializing:**
   - [`animation = Animation(view, info)`](Animation#definition)
@@ -15,7 +15,7 @@
 
 
 ## [GifCropper](GifCropper)
-> **Controller responsible for cropping the GIF file**
+**Controller responsible for cropping the GIF file**
 
 > **Initializing:**
   - [`cropper = GifCropper(info, box, preserve_fps)`](GifCropper#definition)
