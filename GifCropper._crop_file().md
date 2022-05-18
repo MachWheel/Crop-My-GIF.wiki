@@ -21,4 +21,4 @@
 ```
 
 ### Usage
-> Called by [`export_gif()`](GifCropper#export_gif--) function.
+> Called by [`export_gif()`](GifCropper.export_gif()) function.
