@@ -4,8 +4,11 @@
 > It does that by checking the difference between the input and the **default** output
 > **number of frames**.
 
-> `output: str` Output GIF file path  
-> `in_n_frames: int` The input gif file number of frames.  
+> `output: str`  
+> _Output GIF file path_  
+
+> `in_n_frames: int`  
+> _The input gif file number of frames._  
 
 
 ### Definition

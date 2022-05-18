@@ -3,7 +3,8 @@
 > Displays a popup showing the exporting progress  
 > It loops until the task is done, since it can't determine how much time time the task will take to finish.
 
-> `task: Future[str]` Output GIF file path  
+> `task: Future[str]`   
+> _Output GIF file path_  
 
 ### Definition
 ```python

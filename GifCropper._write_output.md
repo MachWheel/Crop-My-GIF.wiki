@@ -2,9 +2,15 @@
 > `Internal - Module function`  
 > Exports a GIF file and returns the specified output path. 
 
-> `output: str` Output GIF file path  
-> `obj` MoviePy GIF object  
-> `fps: float` Exporting frame rate value, where `_DEFAULT_FPS = 20.0`
+> `output: str`  
+> _Output GIF file path_
+
+> `obj`  
+> _MoviePy GIF object_
+
+> `fps: float`  
+> _Exporting frame rate value,  
+> where_ [`_DEFAULT_FPS = 20.0`](GifCropper#internal---module-attribute)
 
 ## Definition
 ```python
