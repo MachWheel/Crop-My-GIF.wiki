@@ -4,3 +4,4 @@
 `Instance functions:  `
 
 - [`export_gif()`](GifCropper.export_gif())
+- [`_crop_file()`](GifCropper._crop_file())
