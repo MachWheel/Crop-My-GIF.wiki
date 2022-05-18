@@ -23,7 +23,7 @@ cropper = GifCropper(info, box, preserve_fps)
 
 ***
 
-# export_gif ( )
+# export_gif( )
 > `Instance function`  
 > Executes a threaded call to GifCropper object **_crop_file( )** function
 
@@ -44,7 +44,7 @@ output = cropper.export_gif()
 
 ***
 
-# _crop_file ( )
+# _crop_file( )
 > `Internal - Instance function`  
 > _Needs to be called within a thread._  
 > Crops a gif file according to instance attributes:  
@@ -76,7 +76,7 @@ output = cropper.export_gif()
 
 ***
 
-# _write_output (output, obj, fps)
+# _write_output(output, obj, fps)
 > `Internal - Module function`  
 > Exports a GIF file and returns the specified output path. 
 
@@ -86,7 +86,7 @@ output = cropper.export_gif()
 
 ### Definition
 ```python
-def _write_output(output, obj, fps=_DEFAULT_FPS) -> Any:
+def _write_output(output, obj, fps=_DEFAULT_FPS) -> str:
     obj.write_gif(filename=output, program='ffmpeg', fps=fps)
     return output
 ```
@@ -128,16 +128,29 @@ fps = _calculate_real_fps(output, in_n_frames)
 
 ***
 
-# function ( )
-> `Internal - Module function`  
-> Description
+# _show_progress(task)
+> `Internal - Module function`    
+> Displays a popup showing the exporting progress  
+> It loops until the task is done, since it can't determine how much time time the task will take to finish.
+
+> `task: Future[str]` Output GIF file path  
 
 ### Definition
 ```python
-code
+def _show_progress(task: Future[str]) -> None:
+    bar_end, reload_i, i = 100, 99, 0
+    view = PROGRESS_VIEW(importing=False, bar_end=bar_end)
+    while task.running():
+        view.read(timeout=10)
+        if i == reload_i:
+            i = 0
+            view['-TXT-'].update(_msgs.SLOW_EXPORTING())
+        view['-PROG-'].update(current_count=(i + 1))
+        i += 1
+    view.close()
 ```
 
 ### Usage
 ```python
-code
+_show_progress(task)
 ```
