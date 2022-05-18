@@ -10,7 +10,7 @@ class GifCropper:
         self.preserve_fps = preserve_fps
 ```
 
-> **Initializes a new GifCropper instance with attributes:**
+**New GifCropper instance initializes with following attributes:**
 
 > `info: GifInfo` Object containing the gif file information.  
 > `box: CropBox(x0, y0, x1, y1)` Coordinates to crop the file.  
