@@ -1,6 +1,6 @@
 # export_gif( )
 > `Instance function`  
-> Executes a threaded call to GifCropper object [`_crop_file()`](GifCropper._crop_file()) function
+> Executes a threaded call to GifCropper object [`_crop_file()`](GifCropper._crop_file) function
 
 ### Definition
 ```python
