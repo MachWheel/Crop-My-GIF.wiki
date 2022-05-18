@@ -13,6 +13,24 @@
 > **Internal - Instance function:**
   - [`_frame_events()`](Animation._frame_events)
 
+## [CropInfo](CropInfo)
+**Controls UI elements related to cropping**   
+
+> **Initializing:**
+  - [``](CropInfo.)
+
+> **Property:**
+  - [`preserve_fps`](CropInfo.preserve_fps)
+
+> **Instance functions:**
+  - [`update_info(box)`](CropInfo.update_info)
+  - [`clear()`](CropInfo.clear)
+
+> **Internal - Instance functions:**
+  - [`_set_start_info(box)`](CropInfo._set_start_info)
+  - [`_set_all_info(box)`](CropInfo._set_all_info)
+  - [`_set_inputs_state(disabled)`](CropInfo._set_inputs_state)
+
 
 ## [GifCropper](GifCropper)
 **Controller responsible for cropping the GIF file**
