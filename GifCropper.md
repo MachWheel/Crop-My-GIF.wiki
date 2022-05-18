@@ -12,7 +12,7 @@ class GifCropper:
 
 **New GifCropper instance initializes with following attributes:**
 
-> `info: GifInfo` 
+> `info: GifInfo`  
 > Object containing the gif file information.  
 
 > `box: CropBox(x0, y0, x1, y1)`  
