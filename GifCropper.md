@@ -21,8 +21,9 @@ class GifCropper:
 cropper = GifCropper(info, box, preserve_fps)
 ```
 
-### Module attributes
-`_DEFAULT_FPS: float = 20.0` _Default exporting frame rate value_
+### Module attribute
+`_DEFAULT_FPS: float = 20.0`  
+_Default exporting frame rate value_
 
 ### Instance function
   - [`export_gif()`](GifCropper.export_gif)
