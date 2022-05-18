@@ -15,5 +15,18 @@ class CropInfo:
 ```
 ## Usage
 ```python
-animation = Animation(view, info)
+crop_info = CropInfo(view, gif_info)
 ```
+
+## Property:
+  - [`preserve_fps`](CropInfo.preserve_fps)
+
+## Instance functions:
+  - [`update_info(box)`](CropInfo.update_info)
+  - [`clear()`](CropInfo.clear)
+
+## Internal - Instance functions:
+  - [`_set_start_info(box)`](CropInfo._set_start_info)
+  - [`_set_all_info(box)`](CropInfo._set_all_info)
+  - [`_set_inputs_state(disabled)`](CropInfo._set_inputs_state)
+
