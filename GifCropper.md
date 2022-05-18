@@ -13,13 +13,13 @@ class GifCropper:
 **New GifCropper instance initializes with following attributes:**
 
 > `info: GifInfo`  
-> Object containing the gif file information.  
+> _Object containing the gif file information._  
 
 > `box: CropBox(x0, y0, x1, y1)`  
-> Coordinates to crop the file.  
+> _Coordinates to crop the file._ 
 
 > `preserve_fps: bool`  
-> If true the output will have the same frame rate as the input.
+> _If true the output will have the same frame rate as the input._
 
 ### Usage
 ```python
