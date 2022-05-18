@@ -1,15 +1,15 @@
 # Controllers
 ## [Animation](Animation)
 > **Controls the currently displayed GIF animation**
-- `__init__:`
+- **Initializing:**
   - [`animation = Animation(view, info)`](Animation#definition)
 
-- `Instance functions:`
+- **Instance functions:**
   - [`start()`](Animation.start)
   - [`hide_and_pause()`](Animation.hide_and_pause)
   - [`unhide_and_resume()`](Animation.unhide_and_resume)
 
-- `Internal - Instance function:`
+- **Internal - Instance function:**
   - [`_frame_events()`](Animation._frame_events)
 
 
