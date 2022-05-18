@@ -17,7 +17,7 @@
 **Controls UI elements related to cropping**   
 
 > **Initialization:**
-  - [``](CropInfo.)
+  - [`crop_info = CropInfo(view, gif_info)`](CropInfo)
 
 > **Property:**
   - [`preserve_fps`](CropInfo.preserve_fps)
