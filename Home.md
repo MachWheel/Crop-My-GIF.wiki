@@ -2,7 +2,7 @@
 ## [Animation](Animation)
 **Controls the currently displayed GIF animation**
 
-> **Initializing:**
+> **Initialization:**
   - [`animation = Animation(view, info)`](Animation#definition)
 
 > **Instance functions:**
@@ -16,7 +16,7 @@
 ## [CropInfo](CropInfo)
 **Controls UI elements related to cropping**   
 
-> **Initializing:**
+> **Initialization:**
   - [``](CropInfo.)
 
 > **Property:**
@@ -35,7 +35,7 @@
 ## [GifCropper](GifCropper)
 **Controller responsible for cropping the GIF file**
 
-> **Initializing:**
+> **Initialization:**
   - [`cropper = GifCropper(info, box, preserve_fps)`](GifCropper#definition)
 
 > **Instance function:**
