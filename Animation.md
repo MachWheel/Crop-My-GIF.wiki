@@ -1,11 +1,6 @@
 # Animation *(controllers.animation)*
-**Controls GIF animation**
+**Controls the currently displayed GIF animation**
 
-> **Class Functions**:  
->  - [start](https://github.com/MachWheel/Crop-My-GIF/wiki/Animation#start--)
->  - [_frame_events](https://github.com/MachWheel/Crop-My-GIF/wiki/Animation#_frame_events-n_frames-stop)
->  - [hide_and_pause](https://github.com/MachWheel/Crop-My-GIF/wiki/Animation#hide_and_pause--)
->  - [unhide_and_resume](https://github.com/MachWheel/Crop-My-GIF/wiki/Animation#unhide_and_resume--)
 
 ## Definition
 ```python
@@ -19,3 +14,11 @@ class Animation:
 ```python
 animation = Animation(view, info)
 ```
+
+## Instance functions
+  - [`start()`](Animation.start)
+  - [`hide_and_pause()`](Animation.hide_and_pause)
+  - [`unhide_and_resume()`](Animation.unhide_and_resume)
+
+## Internal - Instance function
+  - [`_frame_events()`](Animation._frame_events)
