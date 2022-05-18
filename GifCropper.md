@@ -80,7 +80,7 @@ output = cropper.export_gif()
 > `Internal - Module function`  
 > Exports a GIF file and returns the specified output path. 
 
-> `output` Output GIF file path  
+> `output: str` Output GIF file path  
 > `obj` MoviePy GIF object  
 > `fps: float` Exporting frame rate value, where `_DEFAULT_FPS = 20.0`
 
@@ -101,24 +101,35 @@ output = _write_output(output, gif_obj, 60.0)
 
 ***
 
-# function ( )
-> `Internal` **Module function**  
-> Description
+# _calculate_real_fps(output, in_n_frames)
+> `Internal - Module function`  
+> Calculates and returns the exact input gif frame rate  
+> It does that by checking the difference between the input and the **default** output
+> **number of frames**.
+
+> `output: str` Output GIF file path  
+> `in_n_frames: int` The input gif file number of frames.  
+
 
 ### Definition
 ```python
-code
+def _calculate_real_fps(output, in_n_frames: int) -> float:
+    out_n_frames = 0
+    for _ in iio.imiter(output):
+        out_n_frames += 1
+    fps = (in_n_frames * _DEFAULT_FPS) / out_n_frames
+    return fps
 ```
 
 ### Usage
 ```python
-code
+fps = _calculate_real_fps(output, in_n_frames)
 ```
 
 ***
 
 # function ( )
-> `Internal` **Module function**  
+> `Internal - Module function`  
 > Description
 
 ### Definition
