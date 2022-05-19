@@ -14,7 +14,7 @@
   - [`_frame_events()`](Animation._frame_events)
 
 ## [CropInfo](CropInfo)
-**Controls UI elements related to cropping**   
+**Controls PySimpleGUI elements related to cropping**
 
 > **Initialization:**
   - [`crop_info = CropInfo(view, gif_info)`](CropInfo)
