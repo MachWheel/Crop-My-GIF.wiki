@@ -45,7 +45,7 @@
   - [`_crop_file()`](GifCropper._crop_file)
 
 > **Internal - Module attribute**
-  - [`_DEFAULT_FPS`](GifCropper#module-attributes)
+  - [`_DEFAULT_FPS`](GifCropper#internal---module-attribute)
 
 > **Internal - Module functions:**
   - [`_write_output(output, obj, fps)`](GifCropper._write_output)
