@@ -18,8 +18,12 @@ class CropInfo:
 crop_info = CropInfo(view, gif_info)
 ```
 
-## Property:
-  - [`preserve_fps`](CropInfo.preserve_fps)
+## Property
+```python
+    @property
+    def preserve_fps(self) -> bool:
+        return self._preserve_check.get()
+```
 
 ## Instance functions:
   - [`update_info(box)`](CropInfo.update_info)
@@ -29,4 +33,4 @@ crop_info = CropInfo(view, gif_info)
   - [`_set_start_info(box)`](CropInfo._set_start_info)
   - [`_set_all_info(box)`](CropInfo._set_all_info)
   - [`_set_inputs_state(disabled)`](CropInfo._set_inputs_state)
-
+  

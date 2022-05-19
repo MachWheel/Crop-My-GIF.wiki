@@ -20,7 +20,7 @@
   - [`crop_info = CropInfo(view, gif_info)`](CropInfo)
 
 > **Property:**
-  - [`preserve_fps`](CropInfo.preserve_fps)
+  - [`preserve_fps`](CropInfo#property)
 
 > **Instance functions:**
   - [`update_info(box)`](CropInfo.update_info)
