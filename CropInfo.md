@@ -1,5 +1,5 @@
 # CropInfo *(controllers.crop_info)*
-**Controls UI elements related to cropping**
+**Controls PySimpleGUI elements related to cropping**
 
 ## Definition
 ```python
