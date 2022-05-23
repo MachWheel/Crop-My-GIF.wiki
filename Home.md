@@ -1,3 +1,5 @@
+# WARNING: OUTDATED!
+
 # Controllers
 ## [Animation](Animation)
 **Controls the currently displayed GIF animation**
